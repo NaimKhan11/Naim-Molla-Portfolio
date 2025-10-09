@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Naim | MERN Developer</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+  <!-- Devicon -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo"><i class="fas fa-terminal"></i>My Portfolio</h1>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-toggle" id="menu-toggle"><i class="fas fa-bars"></i></div>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="home">
+    <div class="intro" data-animate="fade-up">
+      <h2>Hello, I'm</h2>
+      <h1 class="glow-text">Naim Molla</h1>
+      <p class="subtitle"><span id="typing"></span></p>
+      <div class="socials">
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+      </div>
+      <a href="#projects" class="btn">See My Work</a>
+    </div>
+    <div class="profile-img" data-animate="fade-left">
+      <img src="naimmulla.jpg" alt="Naim Molla">
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about" data-animate="fade-right">
+    <h2>About Me</h2>
+    <p>
+      I'm a passionate <span>MERN Stack Developer</span> who loves building dynamic and scalable web applications.
+      I specialize in creating interactive front-end and robust backend using React, Node.js, Express & MongoDB.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills" data-animate="fade-up">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card"><i class="devicon-html5-plain colored"></i><p>HTML</p></div>
+      <div class="skill-card"><i class="devicon-css3-plain colored"></i><p>CSS</p></div>
+      <div class="skill-card"><i class="devicon-javascript-plain colored"></i><p>JavaScript</p></div>
+      <div class="skill-card"><i class="devicon-react-original colored"></i><p>React.js</p></div>
+      <div class="skill-card"><i class="devicon-nodejs-plain colored"></i><p>Node.js</p></div>
+      <div class="skill-card"><i class="devicon-express-original"></i><p>Express.js</p></div>
+      <div class="skill-card"><i class="devicon-mongodb-plain colored"></i><p>MongoDB</p></div>
+      <div class="skill-card"><i class="devicon-github-original colored"></i><p>GitHub</p></div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects" data-animate="fade-left">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <img src="https://desku.io/wp-content/uploads/2023/03/Top-6-Website-Builders-For-Ecommerce-best-order-management-system.png" alt="">
+        <div class="project-info">
+          <h3>E-Commerce</h3>
+          <p>MERN-based full-stack blog platform with JWT authentication.</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="https://weblium.com/blog/wp-content/uploads/2021/10/4-1.png" alt="">
+        <div class="project-info">
+          <h3>Girls Parlour</h3>
+          <p>React frontend & Node backend task manager app with drag-and-drop features.</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="https://cdn.vectorstock.com/i/1000v/08/33/home-page-landing-coffee-shop-web-template-vector-42300833.jpg" alt="">
+        <div class="project-info">
+          <h3>Coffee Shop</h3>
+          <p>Minimal dark-themed portfolio using HTML, CSS & JavaScript.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact" data-animate="fade-up">
+    <h2>Contact</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+      <p id="successMsg"></p>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
